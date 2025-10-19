@@ -1,6 +1,9 @@
 package dev.ioexception.dddstudywithshop.product.application;
 
-import dev.ioexception.dddstudywithshop.product.domain.model.Product;
+import dev.ioexception.dddstudywithshop.product.domain.model.product.Price;
+import dev.ioexception.dddstudywithshop.product.domain.model.product.Product;
+import dev.ioexception.dddstudywithshop.product.domain.model.product.ProductName;
+import dev.ioexception.dddstudywithshop.product.domain.model.product.Stock;
 import dev.ioexception.dddstudywithshop.product.domain.repository.ProductRepository;
 import dev.ioexception.dddstudywithshop.product.presentation.dto.request.ProductCreateRequest;
 import dev.ioexception.dddstudywithshop.product.presentation.dto.response.ProductDetailResponse;
@@ -22,9 +25,9 @@ public class ProductService {
 
     public ProductDetailResponse registerProduct(ProductCreateRequest productCreateRequest) {
         Product product = new Product(
-                productCreateRequest.productName(),
-                productCreateRequest.price(),
-                productCreateRequest.stock()
+                new ProductName(productCreateRequest.productName()),
+                new Price(productCreateRequest.price()),
+                new Stock(productCreateRequest.stock())
         );
 
         Product savedProduct = productRepository.save(product);
