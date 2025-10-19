@@ -1,6 +1,6 @@
 package dev.ioexception.dddstudywithshop.product.presentation.dto.response;
 
-import dev.ioexception.dddstudywithshop.product.domain.model.*;
+import dev.ioexception.dddstudywithshop.product.domain.model.product.Product;
 
 public record ProductDetailResponse(
         String productId,

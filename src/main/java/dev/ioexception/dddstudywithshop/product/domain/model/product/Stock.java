@@ -1,4 +1,4 @@
-package dev.ioexception.dddstudywithshop.product.domain.model;
+package dev.ioexception.dddstudywithshop.product.domain.model.product;
 
 import jakarta.persistence.Embeddable;
 
