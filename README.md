@@ -39,20 +39,20 @@
     - 상품의 가격은 1원 이상이다.
     - 상품의 이름은 한글자 이상이다.
 ```text
-+-------------------+
-|     Product       |
-+-------------------+
-| - Long id         |
-| - ProductName name|
-| - Price price     |
-| - Stock stock     |
-| - boolean outOfStock |
-+-------------------+
-| + register()      |
-| + changeStock(qty)|
-| + isOutOfStock()  |
++----------------------------+
+|     Product                |
++----------------------------+
+| - Long id                  |
+| - ProductName name         |
+| - Price price              |
+| - Stock stock              |
+| - boolean outOfStock       |
++----------------------------+
+| + register()               |
+| + changeStock(qty)         |
+| + isOutOfStock()           |
 | + changeOutOfStockStatus() |
-+-------------------+
++----------------------------+
 
 +-------------------+
 |   ProductName     |
@@ -79,7 +79,3 @@
 | + isEmpty():bool  |
 +-------------------+
 ```
-
-todo 
- - 상품 카테고리 추가(enum)
- - dto는 값 타입이 아닌 실제 타입으로 변경.
